@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechUtsav 2027 | College Fest</title>
+  <link rel="stylesheet" href="externalstyle.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">TechUtsav</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#register">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>TechUtsav 2027</h1>
+      <p>Two days of code, culture and competition</p>
+      <p><strong>12–13 February 2027 · Main Campus</strong></p>
+      <a href="#register" class="button">Register Now</a>
+    </section>
+
+    <section id="about">
+      <h2>About the Fest</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Technical</h3>
+          <p>Coding contest, web design challenge and project expo.</p>
+        </article>
+        <article class="card">
+          <h3>Cultural</h3>
+          <p>Music, dance, drama and open mic performances.</p>
+        </article>
+        <article class="card">
+          <h3>Fun Events</h3>
+          <p>Quiz, treasure hunt and gaming arena.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Day</th><th>Time</th><th>Event</th><th>Venue</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Day 1</td><td>9:30 AM</td><td>Inauguration</td><td>Auditorium</td></tr>
+            <tr><td>Day 1</td><td>11:00 AM</td><td>Coding Contest</td><td>Computer Lab</td></tr>
+            <tr><td>Day 1</td><td>2:00 PM</td><td>Quiz</td><td>Seminar Hall</td></tr>
+            <tr><td>Day 2</td><td>10:00 AM</td><td>Project Expo</td><td>Central Block</td></tr>
+            <tr><td>Day 2</td><td>1:00 PM</td><td>Treasure Hunt</td><td>Campus Ground</td></tr>
+            <tr><td>Day 2</td><td>5:00 PM</td><td>Cultural Night</td><td>Open Stage</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      
+      <div class="gallery">
+        <figure><div class="picture p1" aria-hidden="true">💻</div><figcaption>Coding Contest</figcaption></figure>
+        <figure><div class="picture p2" aria-hidden="true">🎤</div><figcaption>Open Mic</figcaption></figure>
+        <figure><div class="picture p3" aria-hidden="true">🤖</div><figcaption>Project Expo</figcaption></figure>
+        <figure><div class="picture p4" aria-hidden="true">💃</div><figcaption>Dance</figcaption></figure>
+        <figure><div class="picture p5" aria-hidden="true">🧠</div><figcaption>Quiz</figcaption></figure>
+        <figure><div class="picture p6" aria-hidden="true">🎮</div><figcaption>Gaming Arena</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="register">
+      <h2>Register</h2>
+      <p class="note">Demo form: submissions are not saved.</p>
+      <form action="#register" method="get">
+        <label for="name">Full name</label>
+        <input type="text" id="name" required minlength="3">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="phone">Mobile number (10 digits)</label>
+        <input type="tel" id="phone" required pattern="[0-9]{10}" maxlength="10">
+
+        <label for="event">Event</label>
+        <select id="event" required>
+          <option value="">Select an event</option>
+          <option>Coding Contest</option>
+          <option>Quiz</option>
+          <option>Project Expo</option>
+          <option>Treasure Hunt</option>
+          <option>Cultural Night</option>
+        </select>
+
+        <label class="check"><input type="checkbox" required> I agree to follow the fest rules</label>
+
+        <button type="submit" class="button">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p align="center">&copy;.TechUtsav 2027.</p>
+  </footer>
+
+</body>
+</html>
